@@ -3,23 +3,29 @@ html, body{
 }
 
 body{
-    background-color: lightsteelblue;
+    background-color: #05120d;
 }
 
 header, nav{
     position: sticky;
-    top: 0;
 }
 
 header{
     display: flex;
+    flex: 1;
+    background-color: #42826c;
+    top: 0;
 }
 
 nav{
     display: flex;
+    flex: 3;
+    background-color: #38705d;
+    top: 5rem;
 }
 
 main{
     height: 100rem;
-    background-color: grey;
+    background-color: #2f5f4e;
+    margin-left: 40rem;
 }
