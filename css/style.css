@@ -31,11 +31,23 @@ nav{
 }
 
 main{
-    height: 100rem;
     background-color: #2f5f4e;
-    margin-left: 40rem;
+    flex: 3;
+    height: 80rem;
+    margin-top: 2rem;
+    margin-right: 3rem;
+    margin-left: 2rem;
 }
 
 .container{
+    display: flex;
     background-color: #05120d;
+    gap: 2rem;
+}
+
+.image{
+    flex: 1;
+    background-color: #2f5f4e;
+    margin-left: 3rem;
+    margin-top: 2rem;
 }
