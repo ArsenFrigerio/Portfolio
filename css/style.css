@@ -1,0 +1,19 @@
+html, body{
+    size: 100%;
+}
+
+body{
+    background-color: lightsteelblue;
+}
+
+header, nav{
+    position: sticky;
+}
+
+header{
+    display: flex;
+}
+
+nav{
+    display: flex;
+}
