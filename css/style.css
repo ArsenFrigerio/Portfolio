@@ -37,6 +37,8 @@ main{
     margin-top: 2rem;
     margin-right: 3rem;
     margin-left: 2rem;
+    margin-bottom: 2rem;
+    justify-content: center;
 }
 
 .container{
@@ -50,4 +52,11 @@ main{
     background-color: #2f5f4e;
     margin-left: 3rem;
     margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+footer{
+    display: flex;
+    height: 10rem;
+    background-color:#2f5f4e;
 }
