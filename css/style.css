@@ -6,6 +6,7 @@ html, body{
 
 body{
     background-color: #010604;
+    font-family: 'PT serif', serif;
 }
 
 header, nav{
@@ -84,4 +85,12 @@ footer{
     display: flex;
     height: 10rem;
     background-color:#2f5f4e;
+}
+
+
+.work-sans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 4rem;
+  font-style: normal;
 }
