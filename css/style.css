@@ -32,6 +32,8 @@ nav{
     background-color: #38705d;
     top: 6rem;
     z-index: 9;
+    justify-content: center;
+    padding: 2rem;
 }
 
 main{
@@ -93,4 +95,18 @@ footer{
   font-optical-sizing: auto;
   font-weight: 4rem;
   font-style: normal;
+}
+
+nav a:link, nav a:visited{
+    color: rgb(90, 45, 45);
+    text-align: center;
+    justify-content: space-between;
+    text-decoration: none;
+}
+
+.betterlink{
+    background-color: grey;
+    padding: 1rem;
+    border-radius: 5rem;
+    display: inline-block;
 }
