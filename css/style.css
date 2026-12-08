@@ -1,6 +1,7 @@
 html, body{
     width: 100%;
     height: 100%;
+    margin: 0;
 }
 
 body{
@@ -9,50 +10,60 @@ body{
 
 header, nav{
     position: sticky;
+    display: flex;
 }
 
 .box{
-    size: 100%;
+    width: 100%;
+    min-height: 100vh;
     background-color: #05120d;
 }
 
 header{
     display: flex;
-    flex: 1;
     background-color: #42826c;
     top: 0;
+    justify-content: center;
 }
 
 nav{
     display: flex;
-    flex: 3;
     background-color: #38705d;
     top: 6rem;
+    z-index: 9;
 }
 
 main{
     background-color: #2f5f4e;
     flex: 3;
     height: 80rem;
-    margin-top: 2rem;
-    margin-right: 3rem;
-    margin-left: 2rem;
-    margin-bottom: 2rem;
-    justify-content: center;
+    margin: 2rem 3rem 2rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 header h1{
     text-align: center;
     font-size: 3rem;
-    margin-left: 45rem;
 }
 
-main h2, h3, p{
+main h2, main h3, main p{
     text-align: center;
 }
 
-main h2{
+.newbox h2{
     font-size: 3rem;
+}
+
+main .newbox {
+    background-color: #42826c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 89%;
+    padding: 1.5rem;
+    margin-top: 2rem;
 }
 
 .container{
