@@ -98,7 +98,7 @@ footer{
 }
 
 nav a:link, nav a:visited{
-    color: rgb(90, 45, 45);
+    color: white;
     text-align: center;
     justify-content: space-between;
     text-decoration: none;
