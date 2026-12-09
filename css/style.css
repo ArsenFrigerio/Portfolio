@@ -111,3 +111,33 @@ nav a:link, nav a:visited{
     display: inline-block;
 }
 
+main .CareerSection{
+    background-color: #42826c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 89%;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+main .Skills{
+    background-color: #42826c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 89%;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+main .Hobbies{
+    background-color: #42826c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 89%;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
