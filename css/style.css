@@ -155,6 +155,19 @@ footer .footerinfohere {
     margin-bottom: 2rem;
 }
 
+.image .SpaceForImage {
+    background-color: #42826c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    padding: 1.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+
 h1{
     font-size: 3.815rem;
 }
