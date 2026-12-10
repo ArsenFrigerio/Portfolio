@@ -45,6 +45,7 @@ main{
     display: flex;
     flex-direction: column;
     align-items: center;
+    border-radius: 3rem;
 }
 
 header h1{
@@ -60,16 +61,6 @@ main h2, main h3, main p{
     font-size: 3rem;
 }
 
-main .newbox {
-    background-color: #42826c;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 89%;
-    padding: 1.5rem;
-    margin-top: 2rem;
-}
-
 .container{
     display: flex;
     background-color: #05120d;
@@ -82,6 +73,7 @@ main .newbox {
     margin-left: 1rem;
     margin-top: 2rem;
     margin-bottom: 2rem;
+    border-radius: 3rem;
 }
 
 footer{
@@ -112,7 +104,7 @@ nav a:link, nav a:visited{
     display: inline-block;
 }
 
-main .CareerSection{
+main .Skills, .Hobbies, .CareerSection, .newbox{
     background-color: #42826c;
     display: flex;
     flex-direction: column;
@@ -120,26 +112,7 @@ main .CareerSection{
     width: 89%;
     padding: 1.5rem;
     margin-top: 2rem;
-}
-
-main .Skills{
-    background-color: #42826c;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 89%;
-    padding: 1.5rem;
-    margin-top: 2rem;
-}
-
-main .Hobbies{
-    background-color: #42826c;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 89%;
-    padding: 1.5rem;
-    margin-top: 2rem;
+    border-radius: 3rem;
     margin-bottom: 2rem;
 }
 
@@ -166,6 +139,7 @@ footer .footerinfohere {
     margin-bottom: 1rem;
     margin-right: 1rem;
     margin-left: 1rem;
+    border-radius: 3rem;
 }
 
 h1{
