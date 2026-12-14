@@ -7,6 +7,7 @@ html, body{
 body{
     background-color: #010604;
     font-family: 'PT serif', serif;
+    color: white;
 }
 
 header, nav{
@@ -30,10 +31,10 @@ header{
 nav{
     display: flex;
     background-color: #38705d;
-    top: 6rem;
+    top: 4.5rem;
     z-index: 9;
-    justify-content: center;
-    padding: 2rem;
+    gap: 1rem;
+    padding: 1rem;
     justify-content: space-around;
 }
 
@@ -50,7 +51,7 @@ main{
 
 header h1{
     text-align: center;
-    font-size: 3rem;
+    font-size: clamp(1.8rem, 4vw, 3rem);
 }
 
 main h2, main h3, main p{
@@ -64,7 +65,9 @@ main h2, main h3, main p{
 .container{
     display: flex;
     background-color: #05120d;
+    flex-direction: row;
     gap: 2rem;
+    padding: 2rem;
 }
 
 .image{
@@ -93,7 +96,7 @@ footer{
 nav a:link, nav a:visited{
     color: white;
     text-align: center;
-    justify-content: space-between;
+    font-size: 1.1rem;
     text-decoration: none;
 }
 
@@ -136,19 +139,23 @@ footer .footerinfohere {
 }
 
 h1{
-    font-size: 3.815rem;
+    font-size: clamp(2rem, 5vw, 3.815rem);
+    margin: 0.5rem 0;
 }
 
 h2{
-    font-size: 3.052rem;
+    font-size: clamp(1.6rem, 4vw, 3.052rem);
+    margin: 0.5rem 0;
 }
 
 h3{
-    font-size: 2.441rem;
+    font-size: (1.3rem, 3vh, 2.441rem);
+    margin: 0.5rem 0;
 }
 
 p{
     font-size: 1rem;
+    line-height: 1.5;
 }
 
 /* Major Third Scale */
