@@ -75,13 +75,17 @@ main h2, main h3, main p{
     gap: 2rem;
     padding: 2rem;
     align-items: flex-start;
+    margin: 0 auto;
 }
 
 .image{
     flex: 1;
     background-color: #2f5f4e;
     display: flex;
-    border-radius: 3rem;
+    border-radius: 2.5rem;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1.25rem;
 }
 
 footer{
@@ -188,6 +192,19 @@ p{
         width: 94%;
         padding: 1rem;
         border-radius: 1rem;
+    }
+
+    .image{
+        order: 1;
+        flex: none;
+        width: 100%;
+        border-radius: 1.5rem;
+    }
+
+    
+    img{
+        max-width: 100%;
+        height: auto;
     }
 
     nav {
